@@ -217,6 +217,18 @@
       "spaceComplexity": "`O(1)` auxiliary space; distinct values are compacted in place using two indices."
     },
     {
+      "id": 35,
+      "title": "Search Insert Position",
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "topic": "binary-search",
+      "difficulty": "Easy",
+      "personalDifficulty": 2,
+      "status": "solved",
+      "solvedAt": "2026-11-09T14:18:58.806Z",
+      "timeComplexity": "O(log n), where n = len(nums); binary search halves the search interval each iteration.",
+      "spaceComplexity": "O(1) auxiliary space; only index variables are stored."
+    },
+    {
       "id": 36,
       "title": "Valid Sudoku",
       "url": "https://leetcode.com/problems/valid-sudoku/",
