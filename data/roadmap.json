@@ -637,6 +637,18 @@
       "spaceComplexity": "`O(a)` auxiliary space for character counts, where `a` is the number of distinct characters in `s`; `a ≤ 26` for uppercase English letters, so constrained space is `O(1)`."
     },
     {
+      "id": 540,
+      "title": "Single Element in a Sorted Array",
+      "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "topic": "binary-search",
+      "difficulty": "Medium",
+      "personalDifficulty": 3,
+      "status": "solved",
+      "solvedAt": "2026-11-09T13:44:40.379Z",
+      "timeComplexity": "O(log n), where n = len(nums); each iteration halves the search interval.",
+      "spaceComplexity": "O(1) auxiliary space; only index variables are stored."
+    },
+    {
       "id": 560,
       "title": "Subarray Sum Equals K",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
